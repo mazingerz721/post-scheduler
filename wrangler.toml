@@ -14,7 +14,7 @@ run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
-database_id = "placeholder"
+database_id = "75c6c168-3009-4156-8401-44a203358094"
 database_name = "post-scheduler"
 
 [[durable_objects.bindings]]
@@ -23,7 +23,6 @@ class_name = "PublishSchedulerDO"
 
 [vars]
 DISABLE_REGISTRATION = "true"
-JWT_SECRET = "some-secret-key"
 
 [[migrations]]
 tag = "v1"
